@@ -1,29 +1,52 @@
-<body style="max-width: 1100px; margin: 0 auto; padding: 20px; font-family: Arial, sans-serif; background: #fafafa;">
-    <h1 style="text-align: center; color: #111;">Western Queens Bike Access & Transit Analysis</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First-Mile Bike Access & Transit Equity in Western Queens</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 1100px; margin: 0 auto; padding: 30px 20px; color: #222; line-height: 1.6; }
+    h1 { font-size: 2rem; margin-bottom: 0.4rem; }
+    h2 { margin-top: 2.5rem; border-bottom: 1px solid #ddd; padding-bottom: 6px; }
+    .subtitle { color: #555; font-size: 1.05rem; margin-bottom: 2rem; }
+    .map-block { margin: 1.8rem 0; }
+    .map-block img { width: 100%; height: auto; border: 1px solid #ccc; border-radius: 6px; }
+    iframe { width: 100%; height: 680px; border: 1px solid #ccc; border-radius: 6px; }
+    .caption { font-size: 0.92rem; color: #555; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1>First-Mile Bike Access &amp; Transit Equity in Western Queens</h1>
+  <p class="subtitle">Evaluating 10-minute cycling and walking catchments, Citi Bike supply, and ACS commute patterns across Astoria, Long Island City, Sunnyside, and Woodside.</p>
 
-    <section style="margin-bottom: 40px; text-align: center;">
-        <h2>Map 1: 10-Minute Bike Reach & Protection Levels</h2>
-        <img src="map_1.png" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 6px;">
-    </section>
+  <div class="map-block">
+    <h2>1. 10-Minute Bike Reach &amp; Infrastructure Protection</h2>
+    <img src="map_1.png" alt="10-Minute Bike Reach and Levels of Protection in Western Queens">
+    <p class="caption">Comparison of 10-minute cycling catchments using designated bike lanes only versus all bikable streets from Western Queens subway stations.</p>
+  </div>
 
-    <section style="margin-bottom: 40px; text-align: center;">
-        <h2>Map 2: Citi Bike Access & Bike Lane Reach</h2>
-        <img src="map_2.png" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 6px;">
-    </section>
+  <div class="map-block">
+    <h2>2. Citi Bike Access &amp; Bike Lane Catchment</h2>
+    <img src="map_2.png" alt="Citi Bike Access and 10-Minute Bike Lane Reach">
+    <p class="caption">Spatial distribution of Citi Bike stations relative to the 10-minute designated bike lane reach around subway hubs.</p>
+  </div>
 
-    <section style="margin-bottom: 40px; text-align: center;">
-        <h2>Map 3: Subway Commute Share & Walk vs. Bike Reach</h2>
-        <img src="map_3.png" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 6px;">
-    </section>
+  <div class="map-block">
+    <h2>3. Subway Commute Share &amp; Walk vs. Bike Reach</h2>
+    <img src="map_3.png" alt="Subway Commute Share and Walk vs Bike Reach">
+    <p class="caption">ACS subway commute mode share overlaid with 10-minute walking and cycling catchments. Hatched tracts indicate high sampling uncertainty (CV &ge; 40%).</p>
+  </div>
 
-    <section style="margin-bottom: 40px; text-align: center;">
-        <h2>Map 4: Citi Bike Density per Census Tract</h2>
-        <img src="map_4.png" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 6px;">
-    </section>
+  <div class="map-block">
+    <h2>4. Citi Bike Dock Capacity per 1,000 Residents</h2>
+    <img src="map_4.png" alt="Citi Bike Dock Capacity per 1,000 Residents">
+    <p class="caption">Residential Citi Bike supply per 1,000 residents across Western Queens census tracts (tracts with fewer than 500 residents excluded to avoid industrial/park denominator distortion).</p>
+  </div>
 
-    <section style="margin-bottom: 40px;">
-    <h2 style="text-align: center;">Interactive Map: Commute Mode Shares & Bike Reach</h2>
-    <iframe src="map_5.html" width="100%" height="700px" style="border: 1px solid #ddd; border-radius: 6px;"></iframe>
-</section>
-
+  <div class="map-block">
+    <h2>5. Interactive Transit, Bike Reach &amp; Commute Explorer</h2>
+    <iframe src="map_5.html" title="Interactive Western Queens Transit and Bike Map"></iframe>
+    <p class="caption">Use the top-right layer menu to toggle commute mode shares, Citi Bike dock ratios, bike lane protection levels, and basemaps. Hover over tracts for quick stats or click for full breakdowns.</p>
+  </div>
 </body>
+</html>
