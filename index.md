@@ -13,7 +13,7 @@ Finally, we would like to understand if residents in neighborhoods that are more
 ## Data and Methodology
 The study was done with GIS methods using Python coding. Network analysis was used for constructing the 10-minute walk and bike sheds, assuming a walking speed of 3 mph and biking speed of 10 mph.
 
-A combination of datasets from multiple sources was extracted for this study. Data for bike lanes, its protected level, subway lines and stations were extracted from New York City and New York State databases respectively. Population and commute mode share data were from the **U.S. Census (American Community Survey 2024 5-year estimates)**. Data for all bikeable streets calculation was extracted from GEOFRABRIK. Finally, Citi Bike share station locations were provided by Citi Bike. 
+A combination of datasets from multiple sources was extracted for this study. Data for bike lanes, its protected level, subway lines and stations were extracted from New York City and New York State databases respectively **(shapefiles)**. Population and commute mode share data were from the **U.S. Census (American Community Survey 2024 5-year estimates)** using **API**. Data for all bikeable streets calculation (Open Street Maps) was extracted from GEOFRABRIK in **Protocolbuffer Binary Format (pbf)**. Finally, Citi Bike share station locations were provided by Citi Bike. 
 
 A few steps were taken to clean the data in order to make them mapping-ready:
 1) New York City bike lane data was narrowed down to the borough of Queens. A series was created to distinguish bike lanes that are protected (Class I).
