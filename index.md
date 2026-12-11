@@ -18,7 +18,9 @@ A few steps were taken to clean the data in order to make them mapping-ready:
 1) New York City bike lane data was narrowed down to the borough of Queens. A series was created to distinguish bike lanes that are protected (Class I).
 2) New York State level census tract shapefiles were narrowed down by county (Queens county/borough).
 3) Commute mode share, population data from census were joined with the census tract shapefile with the attribute "GEOID". While Citi Bike share station data were joined with the census tract using **spatial join**.
-4) Because New York City Subway has multiple services running on the same corridor (or line), the overlap caused issues visually. So cleaning to the dataset was done to show only one service along each corridor. 
+4) Because New York City Subway has multiple services running on the same corridor (or line), the overlap caused issues visually. So cleaning to the dataset was done to show only one service along each corridor.
+5) The bike lane data available only provided the "highest level" on each segment. Meaning I could not know the protection level of every each of bike lane in the area, but instead can only know what was the highest level that existed in a segment. This means if a segment was labeled as protected, it might not be protected along the entire segment, but instead the highest level of bike lane there was Class I (protected). This was a major limitation and compromise when labeling the protection level.
+   
 <br><br>
 ## Results
 ## 1. 10-Minute Bike Reach & Infrastructure Protection
@@ -41,6 +43,9 @@ A combination of bikeable streets with no bike lanes, and different levels of bi
 ## 5. Interactive Transit, Bike Reach & Commute Explorer
 <iframe src="map_5.html" width="100%" height="680" style="border:1px solid #ccc; border-radius:6px;"></iframe>
 <br><br>
+
+## Limitations
+One major limitation is how commute mode share data is collected. If a person biked to the subway station, and then took the subway, they are counted in as using subway to commute, while the fact that they biked for the first mile is overlooked and not counted into the bike mode share. Furthermore, since this is commute mode share, biking for other reasons like recreation and running errands are also overlooked. To solve this as much as possible, I calculated the bike share dock capacity per 1,000 residents and per 1,000 subway riders, instead of 1,000 commuters, to take into consideration subway riders who could bike to the subway and residents who could use it for other purposes. 
 
 ## Sources
 1. https://data.cityofnewyork.us/dataset/New-York-City-Bike-Routes/mzxg-pwib/about_data
