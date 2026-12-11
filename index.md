@@ -9,15 +9,17 @@ Then, we will compare them with the commute mode share of subway, bus, biking, a
 
 Finally, we would like to understand if residents in neighborhoods that are more than a 10-minute walk from the subway but are within a 10-minute bike ride are more likely to commute by the subway. 
 
-## Data
+## Data and Methodology
 The study was a combination of datasets from multiple sources. Data for bike lanes, its protected level, subway lines and stations were extracted from New York City and New York State databases respectively. Population and commute mode share data were from the U.S. Census (American Community Survey 2024 5-year estimates). Data for all bikeable streets calculation was extracted from GEOFRABRIK. Finally, Citi Bike share station locations were provided by Citi Bike. 
 
 A few steps were taken to clean the data in order to make them mapping-ready:
 1) New York City bike lane data was narrowed down to the borough of Queens. A series was created to distinguish bike lanes that are protected (Class I).
 2) New York State level census tract shapefiles were narrowed down by county (Queens county/borough).
-3) Commute mode share, population data from census were joined with the census tract shapefile with the attribute "GEOID". While Citi Bike share station data were joined with the census tract using spatial join. 
+3) Commute mode share, population data from census were joined with the census tract shapefile with the attribute "GEOID". While Citi Bike share station data were joined with the census tract using spatial join.
+4) Because New York City Subway has multiple services running on the same corridor (or line), the overlap caused issues visually. So cleaning were done to show only one service along each corridor. 
 
 
+## Results
 ## 1. 10-Minute Bike Reach & Infrastructure Protection
 ![10-Minute Bike Reach](map_1.png)
 
