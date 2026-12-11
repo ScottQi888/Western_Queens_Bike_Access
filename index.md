@@ -45,7 +45,11 @@ To conclude, a combination of bikeable streets with no bike lanes, and different
 <br><br>
 
 ## Limitations
-One major limitation is how commute mode share data is collected. If a person biked to the subway station, and then took the subway, they are counted in as using subway to commute, while the fact that they biked for the first mile is overlooked and not counted into the bike mode share. Furthermore, since this is commute mode share, biking for other reasons like recreation and running errands are also overlooked. To solve this as much as possible, I calculated the bike share dock capacity per 1,000 residents and per 1,000 subway riders, instead of 1,000 commuters, to take into consideration subway riders who could bike to the subway and residents who could use it for other purposes. 
+One major limitation is how commute mode share data is collected. If a person biked to the subway station, and then took the subway, they are counted as using subway to commute in census data, and is not counted in bike mode share data. Furthermore, since this is commute mode share, biking for other reasons like recreation and running errands are also not counted. This means the actual bike usage in the area could be underestimated. 
+
+In the future, bike traffic data can be used to showcase the actual usage of bikes, regardless of purpose. 
+
+To solve this underestimate for this study, I calculated the bike share dock capacity per 1,000 residents and per 1,000 subway riders, instead of 1,000 commuters, to understand the supply of shared bikes for residents, and for subway riders in respect to people biking for all purposes, and for first and last mile connections to subway.
 
 ## Sources
 1. https://data.cityofnewyork.us/dataset/New-York-City-Bike-Routes/mzxg-pwib/about_data
