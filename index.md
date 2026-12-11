@@ -19,9 +19,7 @@ A few steps were taken to clean the data in order to make them mapping-ready:
 2) New York State level census tract shapefiles were narrowed down by county (Queens county/borough).
 3) Commute mode share, population data from census were joined with the census tract shapefile with the attribute "GEOID". While Citi Bike share station data were joined with the census tract using **spatial join**.
 4) Because New York City Subway has multiple services running on the same corridor (or line), the overlap caused issues visually. So cleaning to the dataset was done to show only one service along each corridor. 
-
 <br><br>
-
 ## Results
 ## 1. 10-Minute Bike Reach & Infrastructure Protection
 ![10-Minute Bike Reach](map_1.png)
