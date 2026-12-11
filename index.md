@@ -9,6 +9,7 @@ Then, we will compare them with the commute mode share of subway, bus, biking, a
 
 Finally, we would like to understand if residents in neighborhoods that are more than a 10-minute walk from the subway but are within a 10-minute bike ride are more likely to commute by the subway. 
 
+<br><br>
 
 ## Data and Methodology
 The study was done with GIS methods using Python coding. Network analysis was used for constructing the 10-minute walk and bike sheds, assuming a walking speed of 3 mph and biking speed of 10 mph.
@@ -21,19 +22,25 @@ A few steps were taken to clean the data in order to make them mapping-ready:
 3) Commute mode share, population data from census were joined with the census tract shapefile with the attribute "GEOID". While Citi Bike share station data were joined with the census tract using **spatial join**.
 4) Because New York City Subway has multiple services running on the same corridor (or line), the overlap caused issues visually. So cleaning to the dataset was done to show only one service along each corridor. 
 
+<br><br>
 
 ## Results
 ## 1. 10-Minute Bike Reach & Infrastructure Protection
 ![10-Minute Bike Reach](map_1.png)
+<br><br>
+This maps compares the 10-minute bike shed created with all bikeable streets (from OSM) to bike lanes (with level labeled). 
+Looking at the map, the 10-minute bike reach for all bikeable streets is the widest, as it is considering any street, regardless of having a designated bike lane or not. Comparatively, the 10-minute bike shed is narrowed when only calculating designated bike lanes. However, note that not all designated bike lanes are created equal, as not all of them are built with protection. Finally, if one is only willing to ride a bike on a protected bike lane, their reach is much narrower. 
 
+A combination of bikeable streets with no bike lanes, and different levels of bike lanes is needed for most first and last mile trips from subway stations in Western Queens.
+<br><br>
 ## 2. Citi Bike Access & Bike Lane Catchment
 ![Citi Bike Access](map_2.png)
-
+<br><br>
 ## 3. Subway Commute Share & Walk vs. Bike Reach
 ![Subway Commute Share](map_3.png)
-
+<br><br>
 ## 4. Citi Bike Dock Capacity per 1,000 Residents
 ![Citi Bike Dock Capacity](map_4.png)
-
+<br><br>
 ## 5. Interactive Transit, Bike Reach & Commute Explorer
 <iframe src="map_5.html" width="100%" height="680" style="border:1px solid #ccc; border-radius:6px;"></iframe>
