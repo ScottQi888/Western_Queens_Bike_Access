@@ -3,9 +3,13 @@
 
 This project will explore the current state and potential of bikes (particularly safe bike infrastructure) as a first and last mile mode of transportation to the subway in the western part of Queens in New York City (including the neighborhoods of Astoria, Sunnyside, Woodside, Long Island City). 
 
-First, we will compare 10-minute walk & bike sheds, bike lanes and its protection levels, and Citi Bike access to understand: 1) How bikes can expand the access of subway within 10-minutes compared to walking, 2) If and how the 10-minute catchment area change between biking on all bikeable streets, bike lanes, and class I (protected) bike lanes, 3) Access to shared bikes 
+We will compare 10-minute walk & bike sheds, bike lanes and its protection levels, and Citi Bike access to understand: 1) How bikes can expand the access of subway within 10-minutes compared to walking, 2) If and how the 10-minute catchment area change between biking on all bikeable streets, bike lanes, and class I (protected) bike lanes, 3) How well are the Citi Bike share stations located and there proximity to bike lanes.
 
-and commute mode share of subway, bus, biking, and walking to understand t
+Then, we will compare them with the commute mode share of subway, bus, biking, and walking of census tracts in the area to understand how the access to different levels of bike lanes, bike share stations & dock capacity, and whether it is in a 10-minute bike shed impact its commute mode share for subway, bus, biking, and walking. 
+
+Finally, we would like to understand if residents in neighborhoods that are more than a 10-minute walk from the subway but are within a 10-minute bike ride are more likely to commute by the subway. 
+
+Data
 
 
 ## 1. 10-Minute Bike Reach & Infrastructure Protection
