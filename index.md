@@ -8,9 +8,7 @@ We will compare 10-minute walk & bike sheds, bike lanes and its protection level
 Then, we will compare them with the commute mode share of subway, bus, biking, and walking of census tracts in the area to understand how the access to different levels of bike lanes, bike share stations & dock capacity, and whether it is in a 10-minute bike shed impact its commute mode share for subway, bus, biking, and walking. 
 
 Finally, we would like to understand if residents in neighborhoods that are more than a 10-minute walk from the subway but are within a 10-minute bike ride are more likely to commute by the subway. 
-
 <br><br>
-
 ## Data and Methodology
 The study was done with GIS methods using Python coding. Network analysis was used for constructing the 10-minute walk and bike sheds, assuming a walking speed of 3 mph and biking speed of 10 mph.
 
