@@ -40,7 +40,7 @@ To conclude, a combination of bikeable streets with no bike lanes, and different
 ## 4. Citi Bike Dock Capacity per 1,000 Residents
 ![Citi Bike Dock Capacity](map_4.png)
 <br><br>
-## 5. Interactive Transit, Bike Reach & Commute Explorer
+## 5. 
 <iframe src="map_5.html" width="100%" height="680" style="border:1px solid #ccc; border-radius:6px;"></iframe>
 <br><br>
 
