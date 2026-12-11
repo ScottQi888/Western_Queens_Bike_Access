@@ -9,6 +9,7 @@ Then, we will compare them with the commute mode share of subway, bus, biking, a
 
 Finally, we would like to understand if residents in neighborhoods that are more than a 10-minute walk from the subway but are within a 10-minute bike ride are more likely to commute by the subway. 
 
+
 ## Data and Methodology
 The study was a combination of datasets from multiple sources. Data for bike lanes, its protected level, subway lines and stations were extracted from New York City and New York State databases respectively. Population and commute mode share data were from the U.S. Census (American Community Survey 2024 5-year estimates). Data for all bikeable streets calculation was extracted from GEOFRABRIK. Finally, Citi Bike share station locations were provided by Citi Bike. 
 
