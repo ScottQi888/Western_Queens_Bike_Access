@@ -40,3 +40,14 @@ A combination of bikeable streets with no bike lanes, and different levels of bi
 <br><br>
 ## 5. Interactive Transit, Bike Reach & Commute Explorer
 <iframe src="map_5.html" width="100%" height="680" style="border:1px solid #ccc; border-radius:6px;"></iframe>
+<br><br>
+
+## Sources
+1. https://data.cityofnewyork.us/dataset/New-York-City-Bike-Routes/mzxg-pwib/about_data
+2. https://data.ny.gov/Transportation/MTA-Subway-Service-Lines/s692-irgq/about_data
+3. https://www2.census.gov/geo/tiger/TIGER2020/TRACT/tl_2020_36_tract.zip
+4. https://gbfs.citibikenyc.com/gbfs/en/station_information.json
+5. https://data.ny.gov/Transportation/MTA-Subway-Stations/39hk-dx4f/about_data
+6. https://download.geofabrik.de/north-america/us/new-york.html
+7. https://data.cityofnewyork.us/City-Government/Borough-Boundaries/gthc-hcne/about_data
+
