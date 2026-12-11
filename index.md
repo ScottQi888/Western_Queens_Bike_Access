@@ -1,7 +1,7 @@
 # An Evaluation of First & Last Mile Bike Access in Western Queens, New York City
 *By Scott Qi | Command-Line GIS Final Project | Edward J. Bloustein School at Rutgers University, NJ*
 
-This project will explore the current state and potential of bikes (particularly safe bike infrastructure) as a first and last mile mode of transportation to the subway in the western part of Queens in New York City (including the neighborhoods of Astoria, Sunnyside, Woodside, Long Island City). 
+This project will explore the current state and potential of bikes as a first and last mile mode of transportation to the subway in the western part of Queens in New York City (including the neighborhoods of Astoria, Sunnyside, Woodside, Long Island City). 
 
 We will compare 10-minute walk & bike sheds, bike lanes and its protection levels, and Citi Bike access to understand: 1) How bikes can expand the access of subway within 10-minutes compared to walking, 2) If and how the 10-minute catchment area change between biking on all bikeable streets, bike lanes, and class I (protected) bike lanes, 3) How well are the Citi Bike share stations located and there proximity to bike lanes.
 
@@ -9,7 +9,11 @@ Then, we will compare them with the commute mode share of subway, bus, biking, a
 
 Finally, we would like to understand if residents in neighborhoods that are more than a 10-minute walk from the subway but are within a 10-minute bike ride are more likely to commute by the subway. 
 
-Data
+## Data
+The study was a combination of datasets from multiple sources. Data for bike lanes, its protected level, subway lines and stations were extracted from New York City and New York State databases respectively. Population and commute mode share data were from the U.S. Census (American Community Survey 2024 5-year estimates). Data for all bikeable streets calculation was extracted from GEOFRABRIK. Finally, Citi Bike share station locations were provided by Citi Bike. 
+
+A few steps were taken to clean the data in order to make them mapping-ready:
+1) New York City bike lane data was 
 
 
 ## 1. 10-Minute Bike Reach & Infrastructure Protection
