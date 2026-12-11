@@ -29,7 +29,7 @@ A few steps were taken to clean the data in order to make them mapping-ready:
 This map compares the 10-minute bike shed created with all bikeable streets (from OSM) to bike lanes (with level labeled). 
 Looking at the map, the 10-minute bike reach for all bikeable streets is the widest, as it is considering any street, regardless of having a designated bike lane or not. Comparatively, the 10-minute bike shed is narrowed when only calculating designated bike lanes. However, note that not all designated bike lanes are created equal, as not all of them are built with protection. Finally, if one is only willing to ride a bike on a protected bike lane, their reach is much narrower. 
 
-A combination of bikeable streets with no bike lanes, and different levels of bike lanes is needed for most first and last mile trips from subway stations in Western Queens.
+To conclude, a combination of bikeable streets with no bike lanes, and different levels of bike lanes is needed for most first and last mile trips from subway stations in Western Queens.
 <br><br>
 ## 2. Citi Bike Access & Bike Lane Catchment
 ![Citi Bike Access](map_2.png)
