@@ -47,7 +47,7 @@ This map shows the 10-minute bike (designated bike lanes only) and walk (OSM) sh
 <br><br>
 This map shows the dock capacity per 1,000 residents in each census tract, with Citi Bike stations and a 10-minute bike shed layered on top. Census tracts with fewer than 500 residents were excluded, as the dock capacity per 1,000 residents would be inflated due to the low population. Looking at the map, there were several census tracts that had higher numbers (more than 30) of docks per 1,000 residents, but a majority of census tracts had fewer than 20 docks per 1,000 residents.
 <br><br>
-## 5. 
+## 5. Interactive Map
 <iframe src="map_5.html" width="100%" height="680" style="border:1px solid #ccc; border-radius:6px;"></iframe>
 <br><br>
 This is an interactive map including the 10-minute walk shed and the 10-minute bike shed with both all bikeable streets and the designated bike lanes, the Citi Bike stations, the bike lanes and their protection levels, as well as options for census tracts to be labeled by different mode shares (bike, subway, bus, walk), and the Citi Bike dock capacity per 1,000 residents and per 1,000 subway riders.
@@ -56,6 +56,8 @@ This is an interactive map including the 10-minute walk shed and the 10-minute b
 One major limitation is how commute mode share data are collected. If a person bikes to the subway station and then takes the subway, they are counted as using the subway to commute in census data and are not counted in bike mode share data. Furthermore, since this is commute mode share, biking for other reasons like recreation and running errands is also not counted. This means the actual bike usage in the area could be underestimated.
 
 In the future, bike traffic data can be used to showcase the actual usage of bikes, regardless of purpose.
+
+It is also worth noting that there are many factors that decide how people get around. In the future, I would like to use machine learning to evaluate and better understand if and how the presence of bike lanes and bike share stations, and their protection level and dock capacity, respectively, change people's mode choice.
 
 For this study, I calculated the bike share dock capacity per 1,000 residents and per 1,000 subway riders, instead of per 1,000 commuters, to understand the supply of shared bikes for residents and for subway riders with respect to people biking for all purposes and for first- and last-mile connections to the subway.
 
