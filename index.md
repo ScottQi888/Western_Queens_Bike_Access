@@ -11,53 +11,53 @@ Finally, we would like to understand if residents in neighborhoods that are more
 
 <br><br>
 ## Data and Methodology
-The study was done with GIS methods using Python coding. Network analysis was used for constructing the 10-minute walk and bike sheds, assuming a walking speed of 3 mph and biking speed of 10 mph.
+The study was done with GIS methods using Python coding. Network analysis was used to construct the 10-minute walk and bike sheds, assuming a walking speed of 3 mph and a biking speed of 10 mph.
 
-A combination of datasets from multiple sources was extracted for this study. Data for bike lanes, its protected level, subway lines and stations were extracted from New York City and New York State databases respectively **(geojseon)**. Population and commute mode share data were from the **U.S. Census (American Community Survey 2024 5-year estimates)** using **API**. Data for all bikeable streets calculation (Open Street Maps) was extracted from GEOFRABRIK in **Protocolbuffer Binary Format (pbf)**. Finally, Citi Bike share station locations were provided by Citi Bike **(json)**. 
+A combination of datasets from multiple sources was extracted for this study. Data for bike lanes, their protection levels, and subway lines and stations were extracted from New York City and New York State databases, respectively **(GeoJSON)**. Population and commute mode share data were obtained from the **U.S. Census (American Community Survey 2024 5-year estimates)** using an API. Data for all bikeable streets calculations (OpenStreetMap) were extracted from Geofabrik in **Protocolbuffer Binary Format (PBF)**. Finally, Citi Bike share station locations were provided by Citi Bike **(JSON)**.
 
 A few steps were taken to clean the data in order to make them mapping-ready:
-1) New York City bike lane data was narrowed down to the borough of Queens. A series was created to distinguish bike lanes that are protected (Class I).
-2) New York State level census tract shapefiles were narrowed down by county (Queens county/borough).
-3) Commute mode share, population data from census were joined with the census tract shapefile with the attribute "GEOID". While Citi Bike share station data were joined with the census tract using **spatial join**.
-4) Because New York City Subway has multiple services running on the same corridor (or line), the overlap caused issues visually. So cleaning to the dataset was done to show only one service along each corridor.
-5) The bike lane data available only provided the "highest level" on each segment. Meaning I could not know the protection level of every each of bike lane in the area, but instead can only know what was the highest level that existed in a segment. This means if a segment was labeled as protected, it might not be protected along the entire segment, but instead the highest level of bike lane there was Class I (protected). This was a major limitation and compromise when labeling the protection level.
+1. New York City bike lane data were narrowed down to the borough of Queens. A series was created to distinguish bike lanes that are protected (Class I).
+2. New York State-level census tract shapefiles were narrowed down by county (Queens County/borough).
+3. Commute mode share and population data from the census were joined with the census tract shapefile using the attribute "GEOID," while Citi Bike share station data were joined with the census tract using a **spatial join**.
+4. Because the New York City Subway has multiple services running on the same corridor (or line), the overlap caused issues visually, so cleaning of the dataset was done to show only one service along each corridor.
+5. The bike lane data available only provided the "highest level" on each segment, meaning I could not know the protection level of every bike lane in the area, but instead could only know what the highest level that existed in a segment was. This means if a segment was labeled as protected, it might not be protected along the entire segment, but instead the highest level of bike lane there was Class I (protected). This was a major limitation and compromise when labeling the protection level.
    
 <br><br>
 ## Results
 ## 1. 10-Minute Bike Reach & Infrastructure Protection
 ![10-Minute Bike Reach](map_1.png)
 <br><br>
-This map compares the 10-minute bike shed created with all bikeable streets (from OSM) to bike lanes (with level labeled). 
-Looking at the map, the 10-minute bike reach for all bikeable streets is the widest, as it is considering any street, regardless of having a designated bike lane or not. Comparatively, the 10-minute bike shed is narrowed when only calculating designated bike lanes. However, note that not all designated bike lanes are created equal, as not all of them are built with protection. Finally, if one is only willing to ride a bike on a protected bike lane, their reach is much narrower. 
+This map compares the 10-minute bike shed created with all bikeable streets (from OSM) to bike lanes (with levels labeled).
+Looking at the map, the 10-minute bike reach for all bikeable streets is the widest, as it considers any street, regardless of whether it has a designated bike lane or not. Comparatively, the 10-minute bike shed is narrowed when only calculating designated bike lanes. However, note that not all designated bike lanes are created equal, as not all of them are built with protection. Finally, if one is only willing to ride a bike on a protected bike lane, one's reach is much narrower.
 
-To conclude, a combination of bikeable streets with no bike lanes, and different levels of bike lanes is needed for most first and last mile trips from subway stations in Western Queens.
+To conclude, a combination of bikeable streets with no bike lanes and different levels of bike lanes is needed for most first- and last-mile trips from subway stations in Western Queens.
 <br><br>
 ## 2. Citi Bike Access & Bike Lane Catchment
 ![Citi Bike Access](map_2.png)
 <br><br>
-This map shows the location of Citi Bike share stations labeled in color based on its distance to the nearest bike lane. Most bike share stations are located near bike lanes, while there are some that are between two bike lanes, or distanced away from them.
+This map shows the location of Citi Bike share stations labeled in color based on their distance to the nearest bike lane. Most bike share stations are located near bike lanes, while there are some that are between two bike lanes or distanced away from them.
 <br><br>
 ## 3. Subway Commute Share & Walk vs. Bike Reach
 ![Subway Commute Share](map_3.png)
 <br><br>
-This map shows the 10-minute bike (designated bike lanes only) and walk (OSM) shed with census tracts labeled by subway commute mode share. The reason I choose subway commute mode share is because I want to find out if census tracts covered by the bike shed would have higher percentage of residents commuting by subway compared to one outside of it. From my observation, the subway commute mode share were lower in census tracts further away from the subway, but I didn't notice any obvious difference between census tracts (similar distance to subway) that were inside the bike shed compared to outside the bike shed.
+This map shows the 10-minute bike (designated bike lanes only) and walk (OSM) sheds with census tracts labeled by subway commute mode share. The reason I chose subway commute mode share is that I want to find out if census tracts covered by the bike shed have a higher percentage of residents commuting by subway compared to ones outside of it. From my observation, the subway commute mode share was lower in census tracts farther away from the subway, but I didn't notice any obvious difference between census tracts (at a similar distance to the subway) that were inside the bike shed compared to outside the bike shed.
 <br><br>
 ## 4. Citi Bike Dock Capacity per 1,000 Residents
 ![Citi Bike Dock Capacity](map_4.png)
 <br><br>
-This map shows the dock capacity per 1,000 residents in each census tract, with Citi Bike stations and 10-minute bike shed layered on top. Census tracts with less that 500 residents were excluded as the dock capacity per 1,000 residents would be inflated due to the low population. Looking at the map, there were several census tracts that had higher numbers (more than 30) of docks per 1,000 residents, but a majority of census tracts had less than 20 docks per 1,000 residents. 
+This map shows the dock capacity per 1,000 residents in each census tract, with Citi Bike stations and a 10-minute bike shed layered on top. Census tracts with fewer than 500 residents were excluded, as the dock capacity per 1,000 residents would be inflated due to the low population. Looking at the map, there were several census tracts that had higher numbers (more than 30) of docks per 1,000 residents, but a majority of census tracts had fewer than 20 docks per 1,000 residents.
 <br><br>
 ## 5. 
 <iframe src="map_5.html" width="100%" height="680" style="border:1px solid #ccc; border-radius:6px;"></iframe>
 <br><br>
-This is an interactive map including 10-minute walk shed and 10-minute bike shed with both all bikeable streets and designated bike lanes, Citi Bike Stations, bike lanes and its protected levels, as well as options for census tracts to be labeled by different mode shares (bike, subway, bus, walk), and Citi Bike dock capacity by per 1,000 residents and per 1,000 subway riders. 
+This is an interactive map including the 10-minute walk shed and the 10-minute bike shed with both all bikeable streets and the designated bike lanes, the Citi Bike stations, the bike lanes and their protection levels, as well as options for census tracts to be labeled by different mode shares (bike, subway, bus, walk), and the Citi Bike dock capacity per 1,000 residents and per 1,000 subway riders.
 <br><br>
 ## Limitations
-One major limitation is how commute mode share data is collected. If a person biked to the subway station, and then took the subway, they are counted as using subway to commute in census data, and is not counted in bike mode share data. Furthermore, since this is commute mode share, biking for other reasons like recreation and running errands are also not counted. This means the actual bike usage in the area could be underestimated. 
+One major limitation is how commute mode share data are collected. If a person bikes to the subway station and then takes the subway, they are counted as using the subway to commute in census data and are not counted in bike mode share data. Furthermore, since this is commute mode share, biking for other reasons like recreation and running errands is also not counted. This means the actual bike usage in the area could be underestimated.
 
-In the future, bike traffic data can be used to showcase the actual usage of bikes, regardless of purpose. 
+In the future, bike traffic data can be used to showcase the actual usage of bikes, regardless of purpose.
 
-For this study, I calculated the bike share dock capacity per 1,000 residents and per 1,000 subway riders, instead of 1,000 commuters, to understand the supply of shared bikes for residents, and for subway riders in respect to people biking for all purposes, and for first and last mile connections to subway.
+For this study, I calculated the bike share dock capacity per 1,000 residents and per 1,000 subway riders, instead of per 1,000 commuters, to understand the supply of shared bikes for residents and for subway riders with respect to people biking for all purposes and for first- and last-mile connections to the subway.
 
 ## Sources
 1. https://data.cityofnewyork.us/dataset/New-York-City-Bike-Routes/mzxg-pwib/about_data
