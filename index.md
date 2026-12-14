@@ -1,13 +1,14 @@
 # An Evaluation of First & Last Mile Bike Access in Western Queens, New York City
 *By Scott Qi | Command-Line GIS Final Project | Edward J. Bloustein School at Rutgers University, NJ*
 
-This project will explore the current state and potential of bikes as a first and last mile mode of transportation to the subway in the western part of Queens in New York City (including the neighborhoods of Astoria, Sunnyside, Woodside, Long Island City). 
+This project will explore the current state and potential of bikes as a first- and last-mile mode of transportation to the subway in the western part of Queens in New York City (including the neighborhoods of Astoria, Sunnyside, Woodside, and Long Island City).
 
-We will compare 10-minute walk & bike sheds, bike lanes and its protection levels, and Citi Bike access to understand: 1) How bikes can expand the access of subway within 10-minutes compared to walking, 2) If and how the 10-minute catchment area changes between biking on all bikeable streets, bike lanes, and class I (protected) bike lanes, 3) How well are the Citi Bike share stations located and their proximity to bike lanes.
+We will compare 10-minute walk and bike sheds, bike lanes and their protection levels, and Citi Bike access to understand: 1) how bikes can expand access to the subway within 10 minutes compared to walking; 2) if and how the 10-minute catchment area changes between biking on all bikeable streets, bike lanes, and Class I (protected) bike lanes; and 3) how well Citi Bike share stations are located and their proximity to bike lanes.
 
-Then, we will compare them with the commute mode share of subway, bus, biking, and walking of census tracts in the area to understand how the access to different levels of bike lanes, bike share stations & dock capacity, and whether it is in a 10-minute bike shed impact its commute mode share for subway, bus, biking, and walking. 
+Then, we will compare them with the commute mode share of subway, bus, biking, and walking for census tracts in the area to understand how access to different levels of bike lanes, bike share stations and dock capacity, and being in a 10-minute bike shed impact their commute mode share for subway, bus, biking, and walking.
 
-Finally, we would like to understand if residents in neighborhoods that are more than a 10-minute walk from the subway but are within a 10-minute bike ride are more likely to commute by the subway. 
+Finally, we would like to understand if residents in neighborhoods that are more than a 10-minute walk from the subway, but are within a 10-minute bike ride, are more likely to commute by subway.
+
 <br><br>
 ## Data and Methodology
 The study was done with GIS methods using Python coding. Network analysis was used for constructing the 10-minute walk and bike sheds, assuming a walking speed of 3 mph and biking speed of 10 mph.
