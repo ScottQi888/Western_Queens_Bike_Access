@@ -52,6 +52,7 @@ This map shows the dock capacity per 1,000 residents in each census tract, with 
 <br><br>
 This is an interactive map including the 10-minute walk shed and the 10-minute bike shed with both all bikeable streets and the designated bike lanes, the Citi Bike stations, the bike lanes and their protection levels, as well as options for census tracts to be labeled by different mode shares (bike, subway, bus, walk), and the Citi Bike dock capacity per 1,000 residents and per 1,000 subway riders.
 <br><br>
+
 ## Limitations
 One major limitation is how commute mode share data are collected. If a person bikes to the subway station and then takes the subway, they are counted as using the subway to commute in census data and are not counted in bike mode share data. Furthermore, since this is commute mode share, biking for other reasons like recreation and running errands is also not counted. This means the actual bike usage in the area could be underestimated.
 
