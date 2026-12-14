@@ -16,7 +16,6 @@ The study was done with GIS methods using Python coding. Network analysis was us
 A combination of datasets from multiple sources was extracted for this study. Data for bike lanes, their protection levels, and subway lines and stations were extracted from New York City and New York State databases, respectively **(GeoJSON)**. Population and commute mode share data were obtained from the **U.S. Census (American Community Survey 2024 5-year estimates)** using an API. Data for all bikeable streets calculations (OpenStreetMap) were extracted from Geofabrik in **Protocolbuffer Binary Format (PBF)**. Finally, Citi Bike share station locations were provided by Citi Bike **(JSON)**.
 
 A few steps were taken to clean the data in order to make them mapping-ready:
-<br><br>
 1. New York City bike lane data were narrowed down to the borough of Queens. A series was created to distinguish bike lanes that are protected (Class I).
 <br><br>
 2. New York State-level census tract shapefiles were narrowed down by county (Queens County/borough).
