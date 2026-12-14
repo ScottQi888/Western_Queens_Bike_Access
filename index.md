@@ -34,22 +34,29 @@ To conclude, a combination of bikeable streets with no bike lanes, and different
 ## 2. Citi Bike Access & Bike Lane Catchment
 ![Citi Bike Access](map_2.png)
 <br><br>
+This map shows the location of Citi Bike share stations labeled in color based on its distance to the nearest bike lane. Most bike share stations are located near bike lanes, while there are some that are between two bike lanes, or distanced away from them.
+<br><br>
 ## 3. Subway Commute Share & Walk vs. Bike Reach
 ![Subway Commute Share](map_3.png)
+<br><br>
+This map shows the 10-minute bike (designated bike lanes only) and walk (OSM) shed with census tracts labeled by subway commute mode share. The reason I choose subway commute mode share is because I want to find out if census tracts covered by the bike shed would have higher percentage of residents commuting by subway compared to one outside of it. From my observation, the subway commute mode share were lower in census tracts further away from the subway, but I didn't notice any obvious difference between census tracts (similar distance to subway) that were inside the bike shed compared to outside the bike shed.
 <br><br>
 ## 4. Citi Bike Dock Capacity per 1,000 Residents
 ![Citi Bike Dock Capacity](map_4.png)
 <br><br>
+This map shows the dock capacity per 1,000 residents in each census tract, with Citi Bike stations and 10-minute bike shed layered on top. Census tracts with less that 500 residents were excluded as the dock capacity per 1,000 residents would be inflated due to the low population. Looking at the map, there were several census tracts that had higher numbers (more than 30) of docks per 1,000 residents, but a majority of census tracts had less than 20 docks per 1,000 residents. 
+<br><br>
 ## 5. 
 <iframe src="map_5.html" width="100%" height="680" style="border:1px solid #ccc; border-radius:6px;"></iframe>
 <br><br>
-
+This is an interactive map including 10-minute walk shed and 10-minute bike shed with both all bikeable streets and designated bike lanes, Citi Bike Stations, bike lanes and its protected levels, as well as options for census tracts to be labeled by different mode shares (bike, subway, bus, walk), and Citi Bike dock capacity by per 1,000 residents and per 1,000 subway riders. 
+<br><br>
 ## Limitations
 One major limitation is how commute mode share data is collected. If a person biked to the subway station, and then took the subway, they are counted as using subway to commute in census data, and is not counted in bike mode share data. Furthermore, since this is commute mode share, biking for other reasons like recreation and running errands are also not counted. This means the actual bike usage in the area could be underestimated. 
 
 In the future, bike traffic data can be used to showcase the actual usage of bikes, regardless of purpose. 
 
-To solve this underestimate for this study, I calculated the bike share dock capacity per 1,000 residents and per 1,000 subway riders, instead of 1,000 commuters, to understand the supply of shared bikes for residents, and for subway riders in respect to people biking for all purposes, and for first and last mile connections to subway.
+For this study, I calculated the bike share dock capacity per 1,000 residents and per 1,000 subway riders, instead of 1,000 commuters, to understand the supply of shared bikes for residents, and for subway riders in respect to people biking for all purposes, and for first and last mile connections to subway.
 
 ## Sources
 1. https://data.cityofnewyork.us/dataset/New-York-City-Bike-Routes/mzxg-pwib/about_data
